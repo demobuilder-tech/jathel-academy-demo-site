@@ -1,6 +1,107 @@
 /* portal */
-const CLASSES=['Primary 4','JSS 2','SS 1'];
-const SUBJECTS={'Primary 4':['English','Mathematics','Basic Science','Social Studies','Creative Arts'],'JSS 2':['English','Mathematics','Basic Science','Basic Technology','Civic Education','Business Studies'],'SS 1':['English','Mathematics','Biology','Economics','Civic Education','Computer Studies']};
+const CLASSES=['Primary 1','Primary 2','Primary 3','Primary 4','Primary 5','Primary 6','JSS 1','JSS 2','JSS 3',,'SS 1','SS 2','SS3'];const SUBJECTS = {
+  Primary1: [
+    'English',
+    'Mathematics',
+    'Basic Science',
+    'Social Studies',
+    'Creative Arts'
+  ],
+
+  Primary2: [
+    'English',
+    'Mathematics',
+    'Basic Science',
+    'Social Studies',
+    'Creative Arts'
+  ],
+
+  Primary3: [
+    'English',
+    'Mathematics',
+    'Basic Science',
+    'Social Studies',
+    'Creative Arts'
+  ],
+
+  Primary4: [
+    'English',
+    'Mathematics',
+    'Basic Science',
+    'Social Studies',
+    'Creative Arts'
+  ],
+
+  Primary5: [
+    'English',
+    'Mathematics',
+    'Basic Science',
+    'Social Studies',
+    'Creative Arts'
+  ],
+
+  Primary6: [
+    'English',
+    'Mathematics',
+    'Basic Science',
+    'Social Studies',
+    'Creative Arts'
+  ],
+
+  'JSS 1': [
+    'English',
+    'Mathematics',
+    'Basic Science',
+    'Basic Technology',
+    'Civic Education',
+    'Business Studies'
+  ],
+
+  'JSS 2': [
+    'English',
+    'Mathematics',
+    'Basic Science',
+    'Basic Technology',
+    'Civic Education',
+    'Business Studies'
+  ],
+
+  'JSS 3': [
+    'English',
+    'Mathematics',
+    'Basic Science',
+    'Basic Technology',
+    'Civic Education',
+    'Business Studies'
+  ],
+
+  'SS 1': [
+    'English',
+    'Mathematics',
+    'Biology',
+    'Economics',
+    'Civic Education',
+    'Computer Studies'
+  ],
+
+  'SS 2': [
+    'English',
+    'Mathematics',
+    'Biology',
+    'Economics',
+    'Civic Education',
+    'Computer Studies'
+  ],
+
+  'SS 3': [
+    'English',
+    'Mathematics',
+    'Biology',
+    'Economics',
+    'Civic Education',
+    'Computer Studies'
+  ]
+};
 const made=[['Ada Sample','Primary 4'],['Bola Example','Primary 4'],['Chidi Demo','Primary 4'],['Dayo Sample','JSS 2'],['Efe Example','JSS 2'],['Femi Demo','JSS 2'],['Grace Sample','SS 1'],['Halima Example','SS 1'],['Ife Demo','SS 1']];
 let pupils=made.map(([name,cls],i)=>({id:i+1,name,cls,att:58-i%4,scores:SUBJECTS[cls].map((_,j)=>[22+(i*7+j*5)%17,30+(i*11+j*7)%28])}));
 try{const s=JSON.parse(localStorage.getItem('jathel-demo'));if(Array.isArray(s)&&s.length)pupils=s}catch(e){}
