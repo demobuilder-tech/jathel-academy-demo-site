@@ -1,0 +1,1 @@
+document.querySelectorAll('form.demo').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.reset();f.querySelector('.msg').textContent='Demo only: nothing was sent. The live site will deliver this to the school office.'});
