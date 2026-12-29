@@ -1,6 +1,7 @@
 /* portal */
-const CLASSES=['Primary 1','Primary 2','Primary 3','Primary 4','Primary 5','Primary 6','JSS 1','JSS 2','JSS 3',,'SS 1','SS 2','SS3'];const SUBJECTS = {
-  Primary1: [
+const CLASSES=['Primary 1','Primary 2','Primary 3','Primary 4','Primary 5','Primary 6','JSS 1','JSS 2','JSS 3',,'SS 1','SS 2','SS3'];
+const SUBJECTS = {
+  'Primary 1': [
     'English',
     'Mathematics',
     'Basic Science',
@@ -8,7 +9,7 @@ const CLASSES=['Primary 1','Primary 2','Primary 3','Primary 4','Primary 5','Prim
     'Creative Arts'
   ],
 
-  Primary2: [
+  'Primary 2': [
     'English',
     'Mathematics',
     'Basic Science',
@@ -16,7 +17,7 @@ const CLASSES=['Primary 1','Primary 2','Primary 3','Primary 4','Primary 5','Prim
     'Creative Arts'
   ],
 
-  Primary3: [
+  'Primary 3': [
     'English',
     'Mathematics',
     'Basic Science',
@@ -24,7 +25,7 @@ const CLASSES=['Primary 1','Primary 2','Primary 3','Primary 4','Primary 5','Prim
     'Creative Arts'
   ],
 
-  Primary4: [
+  'Primary 4': [
     'English',
     'Mathematics',
     'Basic Science',
@@ -32,7 +33,7 @@ const CLASSES=['Primary 1','Primary 2','Primary 3','Primary 4','Primary 5','Prim
     'Creative Arts'
   ],
 
-  Primary5: [
+  'Primary 5': [
     'English',
     'Mathematics',
     'Basic Science',
@@ -40,7 +41,7 @@ const CLASSES=['Primary 1','Primary 2','Primary 3','Primary 4','Primary 5','Prim
     'Creative Arts'
   ],
 
-  Primary6: [
+  'Primary 6': [
     'English',
     'Mathematics',
     'Basic Science',
